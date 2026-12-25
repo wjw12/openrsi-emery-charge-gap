@@ -1,0 +1,18 @@
+  N = 7: E = -9.601334 eV  (residual 1e-03, 165 steps)
+  N = 8: E = -10.319286 eV  (residual 8e-04, 120 steps)
+  N = 9, block (1, 1): E = -9.089715 eV  (residual 1e-03, 106 steps)
+  N = 9, block (-1, 1): E = -8.952463 eV  (residual 1e-03, 112 steps)
+  N = 9, block (-1, -1): E = -8.925341 eV  (residual 9e-04, 131 steps)
+P1 tilted: gap 1.9475 eV
+  N = 7: E = -10.103201 eV  (residual 9e-04, 163 steps)
+  N = 8: E = -10.866740 eV  (residual 1e-03, 99 steps)
+  N = 9, block (1, 1): E = -9.357236 eV  (residual 9e-04, 116 steps)
+  N = 9, block (-1, 1): E = -9.236602 eV  (residual 1e-03, 144 steps)
+  N = 9, block (-1, -1): E = -9.195729 eV  (residual 1e-03, 135 steps)
+P2 tilted: gap 2.2730 eV
+  N = 7: E = -10.733380 eV  (residual 1e-03, 151 steps)
+  N = 8: E = -11.520336 eV  (residual 9e-04, 115 steps)
+  N = 9, block (1, 1): E = -9.717936 eV  (residual 8e-04, 111 steps)
+  N = 9, block (-1, 1): E = -9.579682 eV  (residual 9e-04, 153 steps)
+  N = 9, block (-1, -1): E = -9.546516 eV  (residual 1e-03, 129 steps)
+P3 tilted: gap 2.5894 eV

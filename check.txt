@@ -1,0 +1,7 @@
+2x2: one-body levels against the Bloch matrix, largest difference 8.9e-15 eV
+tilted: one-body levels against the Bloch matrix, largest difference 7.1e-15 eV
+2x2: U = 0 energies against filled levels, largest difference 7.3e-13 eV
+2x2, P1, 5 holes: big.cpp against this program 6.9e-07 eV, lowest of the four blocks 3.1e-07 eV
+2x2, P1: E(S_z = 1) - E(S_z = 0) = 209.76 meV
+2x2, P2: E(S_z = 1) - E(S_z = 0) = 225.64 meV
+2x2, P3: E(S_z = 1) - E(S_z = 0) = 245.15 meV

@@ -1,0 +1,3 @@
+P1 tilted: N = 9, S_z = -3/2, block (1, 1): E = -9.089715 eV  (residual 1e-03, 91 steps)
+P2 tilted: N = 9, S_z = -3/2, block (1, 1): E = -9.357236 eV  (residual 9e-04, 99 steps)
+P3 tilted: N = 9, S_z = -3/2, block (1, 1): E = -9.717935 eV  (residual 9e-04, 91 steps)

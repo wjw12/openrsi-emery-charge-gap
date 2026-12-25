@@ -1,0 +1,3 @@
+P1 2x2, 24 boundary phases: gap from 2.209 to 3.061 eV; lowest addition minus highest removal energy 2.105 eV
+P2 2x2, 24 boundary phases: gap from 2.491 to 3.461 eV; lowest addition minus highest removal energy 2.425 eV
+P3 2x2, 24 boundary phases: gap from 2.880 to 3.862 eV; lowest addition minus highest removal energy 2.767 eV

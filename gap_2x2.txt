@@ -1,0 +1,12 @@
+  N = 3: E = -4.998777 eV  (residual 2e-06, 43 steps)
+  N = 4: E = -5.615024 eV  (residual 3e-06, 53 steps)
+  N = 5: E = -3.905942 eV  (residual 3e-06, 60 steps)
+P1 2x2: gap 2.3253 eV
+  N = 3: E = -5.250090 eV  (residual 2e-06, 45 steps)
+  N = 4: E = -5.912007 eV  (residual 2e-06, 55 steps)
+  N = 5: E = -3.987987 eV  (residual 3e-06, 61 steps)
+P2 2x2: gap 2.5859 eV
+  N = 3: E = -5.530601 eV  (residual 2e-06, 43 steps)
+  N = 4: E = -6.208902 eV  (residual 2e-06, 52 steps)
+  N = 5: E = -3.875345 eV  (residual 2e-06, 61 steps)
+P3 2x2: gap 3.0119 eV
