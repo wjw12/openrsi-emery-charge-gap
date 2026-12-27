@@ -38,3 +38,7 @@ python3 gap.py spin P1     # about 5 minutes
 ## Size correction in the issue
 
 Estimate = exact cluster gap + (Hartree–Fock gap of the infinite plane − Hartree–Fock gap of the same cluster). It assumes that correlations do not change the size dependence. The difference between the estimates from 4 and 8 Cu shows how far this holds.
+
+## License
+
+The author’s original code, text, data and agent trajectories in this revision are licensed under [MIT + No Capture v1.1 (MITNC-1.1)](LICENSE). Third-party materials retain their own terms. Earlier grants and Physics Commons submission terms remain unchanged.
